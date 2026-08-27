@@ -1,0 +1,14 @@
+{
+  "name": "decentralized-healthcare-data-exchange",
+  "version": "1.0.0",
+  "description": "Blockchain-based healthcare data exchange prototype using Solidity smart contracts for patient-controlled consent and record integrity.",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "node": "npx hardhat node"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.29.1"
+  }
+}
